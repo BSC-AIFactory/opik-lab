@@ -193,6 +193,7 @@ The details of this experiment can be viewed in the Opik web interface:
 ![Experiment](./img/02-experiment.png)
 ![Experiment](./img/03-experiment.png)
 
+## 3.1.  Create a new LLM-as-a-Judge experiment
 
 In Opik, an **LLM-as-a-Judge** example passes an evaluation metric to `evaluate()`. This metric uses a language model (the *judge*) to assess the generated response (`output`) against semantic criteria, such as whether it adequately answers the question or contains unsupported claims.
 
