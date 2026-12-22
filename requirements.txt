@@ -1,0 +1,28 @@
+
+# =================================
+# OPIK - Observability
+# =================================
+opik
+
+# =================================
+# LLM Providers
+# =================================
+#openai
+#anthropic
+#google-genai
+#mistralai
+#groq
+#ollama
+
+# =================================
+# LLM Gateway (multiple providers)
+# =================================
+#litellm
+
+# =================================
+# Frameworks
+# =================================
+#langchain
+#langchain-openai
+#langchain-anthropic
+#langchain-google-genai
